@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dmxh67u5bwp5m" path="res://scripts/gameplay/tiger.gd" id="1_tiger"]
+[ext_resource type="Texture2D" uid="uid://clx0cex1qdvqr" path="res://assets/levels/level_1/enemies/tiger_walk_1.png" id="2_tex"]
+
+[sub_resource type="RectangleShape2D" id="Shape_tiger_body"]
+size = Vector2(110, 76)
+
+[sub_resource type="RectangleShape2D" id="Shape_tiger_hit"]
+size = Vector2(112, 62)
+
+[sub_resource type="RectangleShape2D" id="Shape_tiger_stomp"]
+size = Vector2(100, 26)
+
+[node name="Tiger" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_tiger")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.42, 0.42)
+texture = ExtResource("2_tex")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 15)
+shape = SubResource("Shape_tiger_body")
+
+[node name="StompArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StompArea"]
+position = Vector2(0, -24)
+shape = SubResource("Shape_tiger_stomp")
+
+[node name="BodyArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea"]
+position = Vector2(0, 21)
+shape = SubResource("Shape_tiger_hit")

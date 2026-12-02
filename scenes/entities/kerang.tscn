@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://da4gaowld4skl"]
+
+[ext_resource type="Texture2D" uid="uid://b7mvvpc1u4sci" path="res://assets/levels/level_3/objects/Lembar Aset Game Bawah Laut Ceria (1) 3.png" id="1_wn0ov"]
+[ext_resource type="Texture2D" uid="uid://b4066od6f5soe" path="res://assets/ui/hud/icon_interact.png" id="2_r2a7c"]
+
+[node name="Kerang" type="Node2D" unique_id=1669607914]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1829109046]
+position = Vector2(-113.38809, -59.250004)
+scale = Vector2(0.6261905, 0.6261905)
+texture = ExtResource("1_wn0ov")
+
+[node name="Indicator" type="Node2D" parent="Sprite2D" unique_id=2110164215]
+position = Vector2(82.35294, -164.70589)
+scale = Vector2(1.372549, 1.372549)
+
+[node name="Icon" type="Sprite2D" parent="Sprite2D/Indicator" unique_id=1671706277]
+position = Vector2(-10, 14)
+scale = Vector2(0.42, 0.42)
+texture = ExtResource("2_r2a7c")

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ct2h6pob0c5cu"]
+
+[ext_resource type="Script" uid="uid://m05mby34o4jo" path="res://scripts/gameplay/npc_dear.gd" id="1_5d6g6"]
+[ext_resource type="Texture2D" uid="uid://fig4vjpleq67" path="res://assets/ui/dialog/siluet.png" id="2_1rv4u"]
+[ext_resource type="Texture2D" uid="uid://b4066od6f5soe" path="res://assets/ui/hud/icon_interact.png" id="3_6cu4w"]
+
+[node name="Silluet" type="Node2D" unique_id=796686476]
+script = ExtResource("1_5d6g6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1742155669]
+position = Vector2(-22.625004, -68.475)
+scale = Vector2(0.11321139, 0.12758218)
+texture = ExtResource("2_1rv4u")
+
+[node name="Indicator" type="Node2D" parent="." unique_id=1271525554]
+visible = false
+position = Vector2(0, -208)
+
+[node name="Icon" type="Sprite2D" parent="Indicator" unique_id=2069250840]
+scale = Vector2(0.42, 0.42)
+texture = ExtResource("3_6cu4w")

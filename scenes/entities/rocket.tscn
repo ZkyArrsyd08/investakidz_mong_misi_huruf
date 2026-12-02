@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://div6dhda2wyqk"]
+
+[ext_resource type="Texture2D" uid="uid://8l5m3gopahqq" path="res://assets/levels/level_4/objects/Glossy Cartoon Rocket Icon.png" id="1_dkv7l"]
+[ext_resource type="Texture2D" uid="uid://b4066od6f5soe" path="res://assets/ui/hud/icon_interact.png" id="2_agf72"]
+
+[node name="Rocket" type="Node2D" unique_id=23433979]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1593357540]
+position = Vector2(-85, -100.75)
+scale = Vector2(0.083984375, 0.083984375)
+texture = ExtResource("1_dkv7l")
+
+[node name="Indicator" type="Node2D" parent="Sprite2D" unique_id=435397149]
+position = Vector2(82.35294, -164.70589)
+scale = Vector2(1.372549, 1.372549)
+
+[node name="Icon" type="Sprite2D" parent="Sprite2D/Indicator" unique_id=2130331745]
+position = Vector2(78.72964, -466.6875)
+scale = Vector2(1.4507678, 1.4507679)
+texture = ExtResource("2_agf72")

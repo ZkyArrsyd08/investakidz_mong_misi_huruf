@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bnc27affec7de"]
+
+[ext_resource type="Texture2D" uid="uid://t8dsxfb7s4c2" path="res://assets/levels/level_3/objects/bf91f4b4-252b-4367-84f9-17239dde2385 11.png" id="1_2vdav"]
+
+[node name="Bubble" type="Node2D" unique_id=313309526]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=992898601]
+position = Vector2(-51.5, -69.03716)
+scale = Vector2(0.5033784, 0.5033784)
+texture = ExtResource("1_2vdav")

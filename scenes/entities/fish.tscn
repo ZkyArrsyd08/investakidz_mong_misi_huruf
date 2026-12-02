@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dat5avpgsoh7y"]
+
+[ext_resource type="Texture2D" uid="uid://bgydvvi43cqjv" path="res://assets/levels/level_3/enemies/bf91f4b4-252b-4367-84f9-17239dde2385 9.png" id="1_n6yr6"]
+[ext_resource type="Script" path="res://scripts/gameplay/tiger.gd" id="enemy_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(115, 46.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mti6b"]
+size = Vector2(113, 15.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mm1bc"]
+size = Vector2(115, 58.5)
+
+[node name="Fish" type="CharacterBody2D" unique_id=1021857584]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("enemy_script")
+flying = true
+bob_amplitude = 10.0
+speed = 120.0
+patrol_distance = 300.0
+use_tiger_frames = false
+sprite_faces_right = false
+roar_enabled = false
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1394956506]
+position = Vector2(-74.78125, -14.249997)
+scale = Vector2(0.6770833, 0.6770834)
+texture = ExtResource("1_n6yr6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1892586317]
+position = Vector2(-74.5, -12)
+shape = SubResource("RectangleShape2D_4kxuq")
+
+[node name="StompArea" type="Area2D" parent="." unique_id=554842434]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StompArea" unique_id=1865778594]
+position = Vector2(-75.5, -34)
+shape = SubResource("RectangleShape2D_mti6b")
+
+[node name="BodyArea" type="Area2D" parent="." unique_id=800254821]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea" unique_id=432328868]
+position = Vector2(-74.5, 3.25)
+shape = SubResource("RectangleShape2D_mm1bc")
