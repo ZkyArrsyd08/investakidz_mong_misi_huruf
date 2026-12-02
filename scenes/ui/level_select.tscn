@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://cj2hgs5agajfa"]
+
+[ext_resource type="Script" uid="uid://c24a8fiqk6j17" path="res://scripts/ui/level_select.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://btxynb3j77iav" path="res://assets/ui/level_select/Cheerful Floating Castle Skyland 1.png" id="2_p0wlc"]
+[ext_resource type="Texture2D" uid="uid://bmr8qdmu43quj" path="res://assets/ui/level_select/Group 30.png" id="3_ckc44"]
+[ext_resource type="Texture2D" uid="uid://dovox054iwdb5" path="res://assets/ui/level_select/Group 31.png" id="4_o2xx4"]
+[ext_resource type="Texture2D" uid="uid://k4dtkquk47u0" path="res://assets/ui/level_select/Group 32.png" id="5_htctk"]
+[ext_resource type="Texture2D" uid="uid://dv0k3vcvn5vf3" path="res://assets/ui/level_select/Group 33.png" id="6_s6tf7"]
+[ext_resource type="Texture2D" uid="uid://da0ut6pv2tc72" path="res://assets/ui/level_select/Pilih Level Game Banner 1.png" id="7_htctk"]
+[ext_resource type="Texture2D" uid="uid://dlubfmuwb26d2" path="res://assets/ui/level_select/c2da4f7f-45fa-4e3d-825b-bd7ffdc25096 7.png" id="12_u4mbh"]
+[ext_resource type="Texture2D" uid="uid://bwhi1t6e03kle" path="res://assets/ui/level_select/c2da4f7f-45fa-4e3d-825b-bd7ffdc25096 2.png" id="13_rovvv"]
+
+[node name="LevelSelect" type="Control" unique_id=1174144518]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=676206042]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_p0wlc")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Level1" type="TextureButton" parent="." unique_id=275835086]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -590.0
+offset_top = -78.0
+offset_right = -316.59677
+offset_bottom = 123.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("3_ckc44")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Level2" type="TextureButton" parent="." unique_id=400575454]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -281.0
+offset_top = -80.0
+offset_right = -7.5968018
+offset_bottom = 121.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("4_o2xx4")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Level3" type="TextureButton" parent="." unique_id=1390355766]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 6.0
+offset_top = -81.0
+offset_right = 279.4032
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("5_htctk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Level4" type="TextureButton" parent="." unique_id=609130014]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 310.0
+offset_top = -82.0
+offset_right = 583.4032
+offset_bottom = 119.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("6_s6tf7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Judul" type="TextureRect" parent="." unique_id=859839457]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -300.0
+offset_right = 219.48718
+offset_bottom = -118.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_htctk")
+expand_mode = 1
+
+[node name="BtnKembali" type="TextureButton" parent="." unique_id=266094645]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 0
+offset_left = 26.0
+offset_top = 25.0
+offset_right = 95.5484
+offset_bottom = 91.0
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("12_u4mbh")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BtnPause" type="TextureButton" parent="." unique_id=1891085597]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 25.0
+offset_right = -26.45166
+offset_bottom = 91.0
+grow_horizontal = 0
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("13_rovvv")
+ignore_texture_size = true
+stretch_mode = 0

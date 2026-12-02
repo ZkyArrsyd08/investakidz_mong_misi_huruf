@@ -1,0 +1,5 @@
+@"
+.godot/
+.export/
+*.tmp
+"@ | Out-File -Encoding utf8 .gitignore

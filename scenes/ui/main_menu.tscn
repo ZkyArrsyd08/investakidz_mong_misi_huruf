@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://dqx6m8h3kk1y5"]
+
+[ext_resource type="Script" uid="uid://co44xfnlwcpgk" path="res://scripts/ui/main_menu.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c24inryfmjs3i" path="res://assets/ui/main_menu/bg_main_menu.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://4gjqed32ysja" path="res://assets/ui/main_menu/logo.png" id="3_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://bblaf1rmd0giy" path="res://assets/ui/main_menu/btn_play.png" id="4_play"]
+[ext_resource type="Texture2D" uid="uid://lgh6nxosoh24" path="res://assets/ui/main_menu/btn_sound.png" id="5_sound"]
+[ext_resource type="Texture2D" uid="uid://c1d7ma6ldlauc" path="res://assets/ui/main_menu/btn_settings.png" id="6_settings"]
+[ext_resource type="Texture2D" uid="uid://b65ydls1j7lug" path="res://assets/ui/main_menu/btn_trophy.png" id="7_trophy"]
+[ext_resource type="Texture2D" uid="uid://x04xb7qjqrgn" path="res://assets/ui/main_menu/btn_info.png" id="8_info"]
+
+[node name="MainMenu" type="Control" unique_id=1033214865]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=318476111]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1912005448]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -139.0
+offset_top = -6.8000183
+offset_right = 138.0
+offset_bottom = 288.66666
+grow_horizontal = 2
+pivot_offset = Vector2(135, 144)
+texture = ExtResource("3_tbmy8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BtnPlay" type="TextureButton" parent="." unique_id=1492565089]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.0
+offset_top = -38.0
+offset_right = 95.0
+offset_bottom = 148.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(98, 93)
+texture_normal = ExtResource("4_play")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TopRightButtons" type="HBoxContainer" parent="." unique_id=698979250]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -245.0
+offset_top = 18.0
+offset_right = -40.0
+offset_bottom = 114.0
+grow_horizontal = 0
+theme_override_constants/separation = 5
+
+[node name="BtnSound" type="TextureButton" parent="TopRightButtons" unique_id=277160668]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+texture_normal = ExtResource("5_sound")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BtnSettings" type="TextureButton" parent="TopRightButtons" unique_id=1575285614]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+texture_normal = ExtResource("6_settings")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BottomButtons" type="HBoxContainer" parent="." unique_id=43576207]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -205.0
+offset_top = -208.0
+offset_right = 192.0
+offset_bottom = -108.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 189
+
+[node name="BtnInfo" type="TextureButton" parent="BottomButtons" unique_id=1867626911]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+texture_normal = ExtResource("8_info")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BtnTrophy" type="TextureButton" parent="BottomButtons" unique_id=815269775]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+texture_normal = ExtResource("7_trophy")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=382665866]
+unique_name_in_owner = true

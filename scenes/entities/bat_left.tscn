@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c85343n5wp7ne"]
+
+[ext_resource type="Texture2D" uid="uid://bfomgfffdklww" path="res://assets/levels/level_2/enemies/Cute Purple Bat Enemy Sprite 3.png" id="1_pr80c"]
+[ext_resource type="Script" path="res://scripts/gameplay/tiger.gd" id="enemy_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_82a8k"]
+size = Vector2(145, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5yryd"]
+size = Vector2(151, 23)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uw3jc"]
+size = Vector2(115, 42)
+
+[node name="BatLeft" type="CharacterBody2D" unique_id=875546069]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("enemy_script")
+flying = true
+bob_amplitude = 14.0
+speed = 110.0
+patrol_distance = 260.0
+use_tiger_frames = false
+sprite_faces_right = false
+roar_enabled = false
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1467654448]
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("1_pr80c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1421307707]
+position = Vector2(1.5, 3)
+shape = SubResource("RectangleShape2D_82a8k")
+
+[node name="StompArea" type="Area2D" parent="." unique_id=195819071]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StompArea" unique_id=851121524]
+position = Vector2(1.5, -13.5)
+shape = SubResource("RectangleShape2D_5yryd")
+
+[node name="BodyArea" type="Area2D" parent="." unique_id=188055176]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea" unique_id=1564230970]
+position = Vector2(3.5, 17)
+shape = SubResource("RectangleShape2D_uw3jc")

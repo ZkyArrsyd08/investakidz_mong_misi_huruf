@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://brv80wm74mtyt"]
+
+[ext_resource type="Script" path="res://scripts/gameplay/tiger.gd" id="enemy_script"]
+[ext_resource type="Texture2D" uid="uid://cyh2nxe12x6fk" path="res://assets/levels/level_4/enemies/alien_ufo.png" id="1_h100l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8rjw"]
+size = Vector2(115, 46.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vbw7"]
+size = Vector2(113, 15.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_np108"]
+size = Vector2(115, 58.5)
+
+[node name="Alien" type="CharacterBody2D" unique_id=1521066394]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("enemy_script")
+flying = true
+use_tiger_frames = false
+roar_enabled = false
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1144934872]
+position = Vector2(-74.40542, -5.5000043)
+scale = Vector2(0.46976733, 0.46976745)
+texture = ExtResource("1_h100l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2142080626]
+position = Vector2(-74.5, -12)
+shape = SubResource("RectangleShape2D_u8rjw")
+
+[node name="StompArea" type="Area2D" parent="." unique_id=2056149359]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StompArea" unique_id=1328186431]
+position = Vector2(-75.5, -34)
+shape = SubResource("RectangleShape2D_3vbw7")
+
+[node name="BodyArea" type="Area2D" parent="." unique_id=1152859711]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea" unique_id=2114110834]
+position = Vector2(-74.5, 3.25)
+shape = SubResource("RectangleShape2D_np108")

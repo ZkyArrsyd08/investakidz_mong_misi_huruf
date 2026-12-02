@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d0qvlwy6gyiu4"]
+
+[ext_resource type="Texture2D" uid="uid://di72w2656s2j0" path="res://assets/levels/level_2/objects/Gleaming Blue Diamond in Stone.png" id="1_okr8r"]
+[ext_resource type="Texture2D" uid="uid://b4066od6f5soe" path="res://assets/ui/hud/icon_interact.png" id="2_bd64o"]
+
+[node name="Diamond" type="Node2D" unique_id=962477879]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1423362995]
+position = Vector2(-103.03951, -53.545433)
+rotation = -0.8201113
+scale = Vector2(0.120850235, 0.12085023)
+texture = ExtResource("1_okr8r")
+
+[node name="Indicator" type="Node2D" parent="Sprite2D" unique_id=2125222997]
+position = Vector2(82.35294, -164.70589)
+scale = Vector2(1.372549, 1.372549)
+
+[node name="Icon" type="Sprite2D" parent="Sprite2D/Indicator" unique_id=1991870033]
+position = Vector2(334.46234, -128.59232)
+rotation = 0.8003694
+scale = Vector2(1.4620025, 1.4620026)
+texture = ExtResource("2_bd64o")
