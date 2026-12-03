@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bu2e24n5wthv2"
-path="res://.godot/imported/Rectangle 17.png-c3cabbffcdd8e810db485201847f48cf.ctex"
+uid="uid://6uguq42aiya4"
+path="res://.godot/imported/sea_bg_2.png-9f414f7674904c21ef9fbd0d6bb10da4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/levels/level_4/background/Rectangle 17.png"
-dest_files=["res://.godot/imported/Rectangle 17.png-c3cabbffcdd8e810db485201847f48cf.ctex"]
+source_file="res://assets/levels/level_3/background/sea_bg_2.png"
+dest_files=["res://.godot/imported/sea_bg_2.png-9f414f7674904c21ef9fbd0d6bb10da4.ctex"]
 
 [params]
 

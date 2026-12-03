@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dasfl7c3gummk"
-path="res://.godot/imported/Group 48.png-f04ec54d574ec3c85665a26f2f08f533.ctex"
+uid="uid://cnjpbn105uc2"
+path="res://.godot/imported/Rectangle 17_4.png-05ab70dca8e5261f7861f8dbfc1666c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/levels/level_4/background/Group 48.png"
-dest_files=["res://.godot/imported/Group 48.png-f04ec54d574ec3c85665a26f2f08f533.ctex"]
+source_file="res://assets/levels/level_4/background/Rectangle 17_4.png"
+dest_files=["res://.godot/imported/Rectangle 17_4.png-05ab70dca8e5261f7861f8dbfc1666c2.ctex"]
 
 [params]
 

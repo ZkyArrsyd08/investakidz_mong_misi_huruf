@@ -1,7 +1,13 @@
 [gd_scene format=3 uid="uid://0jcbfskuabjp"]
 
-[ext_resource type="Texture2D" uid="uid://bu2e24n5wthv2" path="res://assets/levels/level_4/background/Rectangle 17.png" id="1_huvaw"]
-[ext_resource type="Texture2D" uid="uid://dasfl7c3gummk" path="res://assets/levels/level_4/background/Group 48.png" id="2_6malg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Rectangle 17_1.png" id="tile1_1_huvaw"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Rectangle 17_2.png" id="tile2_1_huvaw"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Rectangle 17_3.png" id="tile3_1_huvaw"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Rectangle 17_4.png" id="tile4_1_huvaw"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Group 48_1.png" id="tile1_2_6malg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Group 48_2.png" id="tile2_2_6malg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Group 48_3.png" id="tile3_2_6malg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_4/background/Group 48_4.png" id="tile4_2_6malg"]
 [ext_resource type="Texture2D" uid="uid://cpd07pk1hahw0" path="res://assets/ui/hud/btn_pause.png" id="3_wom6i"]
 [ext_resource type="Texture2D" uid="uid://rwmmu6bsensl" path="res://assets/ui/hud/banana_pill.png" id="4_ycko3"]
 [ext_resource type="Texture2D" uid="uid://cq4a72kfl4ju" path="res://assets/levels/level_1/collectibles/banana.png" id="5_x7blo"]
@@ -74,17 +80,47 @@ height = 124.0
 [node name="level_4" type="Node2D" unique_id=118870391]
 script = ExtResource("level4_script")
 
-[node name="SpaceBackground" type="Sprite2D" parent="." unique_id=1638468602]
-position = Vector2(4229.806, 360.04297)
+[node name="SpaceBackground" type="Sprite2D" parent="." unique_id=1189709946]
+position = Vector2(1057.474, 360.04297)
 scale = Vector2(0.668, 0.668)
-texture = ExtResource("1_huvaw")
+texture = ExtResource("tile1_1_huvaw")
+
+[node name="SpaceBackground2" type="Sprite2D" parent="." unique_id=561060838]
+position = Vector2(3172.028, 360.04297)
+scale = Vector2(0.668, 0.668)
+texture = ExtResource("tile2_1_huvaw")
+
+[node name="SpaceBackground3" type="Sprite2D" parent="." unique_id=180521324]
+position = Vector2(5287.584, 360.04297)
+scale = Vector2(0.668, 0.668)
+texture = ExtResource("tile3_1_huvaw")
+
+[node name="SpaceBackground4" type="Sprite2D" parent="." unique_id=284570285]
+position = Vector2(7402.138, 360.04297)
+scale = Vector2(0.668, 0.668)
+texture = ExtResource("tile4_1_huvaw")
 
 [node name="Space" type="Node2D" parent="." unique_id=1777596341]
 
-[node name="Sprite2D" type="Sprite2D" parent="Space" unique_id=2033636979]
-position = Vector2(4299.4995, 122.69386)
+[node name="Sprite2D" type="Sprite2D" parent="Space" unique_id=1031247021]
+position = Vector2(1107.8202, 122.69386)
 scale = Vector2(0.6957339, 0.71847826)
-texture = ExtResource("2_6malg")
+texture = ExtResource("tile1_2_6malg")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Space" unique_id=998017869]
+position = Vector2(3235.3745, 122.69386)
+scale = Vector2(0.6957339, 0.71847826)
+texture = ExtResource("tile2_2_6malg")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Space" unique_id=250013383]
+position = Vector2(5363.6245, 122.69386)
+scale = Vector2(0.6957339, 0.71847826)
+texture = ExtResource("tile3_2_6malg")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Space" unique_id=616819858]
+position = Vector2(7491.1788, 122.69386)
+scale = Vector2(0.6957339, 0.71847826)
+texture = ExtResource("tile4_2_6malg")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=207786564]
 

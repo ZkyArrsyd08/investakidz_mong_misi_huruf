@@ -18,7 +18,10 @@
 [ext_resource type="Texture2D" uid="uid://deysoqvglqufx" path="res://assets/levels/level_2/blocks/block_orange_2.png" id="block_orange_2"]
 [ext_resource type="Script" uid="uid://b5d0py2hjet0w" path="res://scripts/gameplay/brick_block.gd" id="brick"]
 [ext_resource type="Texture2D" uid="uid://cpd07pk1hahw0" path="res://assets/ui/hud/btn_pause.png" id="btn_pause"]
-[ext_resource type="Texture2D" uid="uid://dp6yv7ucughfh" path="res://assets/levels/level_2/background/cave_bg.png" id="cave_bg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_2/background/cave_bg_1.png" id="tile1_cave_bg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_2/background/cave_bg_2.png" id="tile2_cave_bg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_2/background/cave_bg_3.png" id="tile3_cave_bg"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_2/background/cave_bg_4.png" id="tile4_cave_bg"]
 [ext_resource type="Script" uid="uid://byj4ytcbvcdjf" path="res://scripts/gameplay/collectible.gd" id="collectible"]
 [ext_resource type="Texture2D" uid="uid://dy28avt2rlmyh" path="res://assets/levels/level_2/collectibles/letter_a.png" id="ltr_a"]
 [ext_resource type="Texture2D" uid="uid://b0dx6u3sdplkq" path="res://assets/levels/level_2/collectibles/letter_t.png" id="ltr_t"]
@@ -123,11 +126,29 @@ height = 124.0
 [node name="Level2" type="Node2D" unique_id=664109884]
 script = ExtResource("lvl")
 
-[node name="CaveBackground" type="Sprite2D" parent="." unique_id=39360882]
+[node name="CaveBackground" type="Sprite2D" parent="." unique_id=795425564]
 z_index = -100
-position = Vector2(4222.5, 360)
+position = Vector2(1040.67, 360.0)
 scale = Vector2(0.67, 0.67)
-texture = ExtResource("cave_bg")
+texture = ExtResource("tile1_cave_bg")
+
+[node name="CaveBackground2" type="Sprite2D" parent="." unique_id=423946139]
+z_index = -100
+position = Vector2(3161.555, 360.0)
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("tile2_cave_bg")
+
+[node name="CaveBackground3" type="Sprite2D" parent="." unique_id=947876999]
+z_index = -100
+position = Vector2(5283.445, 360.0)
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("tile3_cave_bg")
+
+[node name="CaveBackground4" type="Sprite2D" parent="." unique_id=1497871144]
+z_index = -100
+position = Vector2(7404.33, 360.0)
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("tile4_cave_bg")
 
 [node name="CaveCeiling" type="Node2D" parent="." unique_id=465838922]
 z_index = -90

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dp6yv7ucughfh"
-path="res://.godot/imported/cave_bg.png-6889917fb714674e2144380494443d4d.ctex"
+uid="uid://r0x7yaghfi84"
+path="res://.godot/imported/Rectangle 17_3.png-69271dd3ec8bc00905a82c6e5c679525.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/levels/level_2/background/cave_bg.png"
-dest_files=["res://.godot/imported/cave_bg.png-6889917fb714674e2144380494443d4d.ctex"]
+source_file="res://assets/levels/level_4/background/Rectangle 17_3.png"
+dest_files=["res://.godot/imported/Rectangle 17_3.png-69271dd3ec8bc00905a82c6e5c679525.ctex"]
 
 [params]
 

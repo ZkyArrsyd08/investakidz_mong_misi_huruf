@@ -1,7 +1,13 @@
 [gd_scene format=3 uid="uid://b68xpunmwvsen"]
 
-[ext_resource type="Texture2D" uid="uid://b6wyecw2tv4eq" path="res://assets/levels/level_3/background/sea_bg.png" id="1_70nk6"]
-[ext_resource type="Texture2D" uid="uid://dbeld017y3dxi" path="res://assets/levels/level_3/overlay/sea_bg.png" id="2_p6vls"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/background/sea_bg_1.png" id="tile1_1_70nk6"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/background/sea_bg_2.png" id="tile2_1_70nk6"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/background/sea_bg_3.png" id="tile3_1_70nk6"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/background/sea_bg_4.png" id="tile4_1_70nk6"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/overlay/sea_bg_1.png" id="tile1_2_p6vls"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/overlay/sea_bg_2.png" id="tile2_2_p6vls"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/overlay/sea_bg_3.png" id="tile3_2_p6vls"]
+[ext_resource type="Texture2D" path="res://assets/levels/level_3/overlay/sea_bg_4.png" id="tile4_2_p6vls"]
 [ext_resource type="Texture2D" uid="uid://bshcumpqdti3" path="res://assets/levels/level_3/platforms/Lembar Aset Game Bawah Laut Ceria (1) 1.png" id="3_hhfj6"]
 [ext_resource type="Texture2D" uid="uid://shs0cs5jntef" path="res://assets/levels/level_3/platforms/Lembar Aset Game Bawah Laut Ceria (1) 5.png" id="4_hhfj6"]
 [ext_resource type="Texture2D" uid="uid://cpd07pk1hahw0" path="res://assets/ui/hud/btn_pause.png" id="4_wae8j"]
@@ -68,17 +74,47 @@ height = 124.0
 [node name="level_3" type="Node2D" unique_id=1701159825]
 script = ExtResource("lvl3_script")
 
-[node name="SeaBackground" type="Sprite2D" parent="." unique_id=1499366489]
-position = Vector2(4232.8057, 360.04272)
+[node name="SeaBackground" type="Sprite2D" parent="." unique_id=203694312]
+position = Vector2(1058.7029, 360.04272)
 scale = Vector2(0.66837287, 0.6700792)
-texture = ExtResource("1_70nk6")
+texture = ExtResource("tile1_1_70nk6")
+
+[node name="SeaBackground2" type="Sprite2D" parent="." unique_id=255555737]
+position = Vector2(3174.4373, 360.04272)
+scale = Vector2(0.66837287, 0.6700792)
+texture = ExtResource("tile2_1_70nk6")
+
+[node name="SeaBackground3" type="Sprite2D" parent="." unique_id=1863673106]
+position = Vector2(5291.1741, 360.04272)
+scale = Vector2(0.66837287, 0.6700792)
+texture = ExtResource("tile3_1_70nk6")
+
+[node name="SeaBackground4" type="Sprite2D" parent="." unique_id=1250797845]
+position = Vector2(7406.9085, 360.04272)
+scale = Vector2(0.66837287, 0.6700792)
+texture = ExtResource("tile4_1_70nk6")
 
 [node name="SeaFloor" type="Node2D" parent="." unique_id=1625681008]
 
-[node name="Sprite2D" type="Sprite2D" parent="SeaFloor" unique_id=705431773]
-position = Vector2(4232.5, 371.69345)
+[node name="Sprite2D" type="Sprite2D" parent="SeaFloor" unique_id=302142728]
+position = Vector2(1058.6262, 371.69345)
 scale = Vector2(0.66832465, 0.6901731)
-texture = ExtResource("2_p6vls")
+texture = ExtResource("tile1_2_p6vls")
+
+[node name="Sprite2D2" type="Sprite2D" parent="SeaFloor" unique_id=885310972]
+position = Vector2(3174.2079, 371.69345)
+scale = Vector2(0.66832465, 0.6901731)
+texture = ExtResource("tile2_2_p6vls")
+
+[node name="Sprite2D3" type="Sprite2D" parent="SeaFloor" unique_id=1351527726]
+position = Vector2(5290.7921, 371.69345)
+scale = Vector2(0.66832465, 0.6901731)
+texture = ExtResource("tile3_2_p6vls")
+
+[node name="Sprite2D4" type="Sprite2D" parent="SeaFloor" unique_id=224551738]
+position = Vector2(7406.3738, 371.69345)
+scale = Vector2(0.66832465, 0.6901731)
+texture = ExtResource("tile4_2_p6vls")
 
 [node name="Platform" type="Node2D" parent="." unique_id=1305039191]
 
